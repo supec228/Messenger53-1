@@ -1,0 +1,163 @@
+{
+  "project_info": {
+    "project_number": "712389042274",
+    "firebase_url": "https://messenger53-1-default-rtdb.firebaseio.com",
+    "project_id": "messenger53-1",
+    "storage_bucket": "messenger53-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712389042274:android:778e8a4d044bdb5244b13b",
+        "android_client_info": {
+          "package_name": "com.example.messenger53_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDObwUjXKkbKraGpl5wpLAxL2Az8N-o1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712389042274:android:be76b09264a834bd44b13b",
+        "android_client_info": {
+          "package_name": "com.example.messenger53_1_Osharov"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDObwUjXKkbKraGpl5wpLAxL2Az8N-o1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712389042274:android:c7e70d6e5aad5b2344b13b",
+        "android_client_info": {
+          "package_name": "com.example.messenger53_1_iliyn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDObwUjXKkbKraGpl5wpLAxL2Az8N-o1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712389042274:android:a44ecfbb3f02a3c044b13b",
+        "android_client_info": {
+          "package_name": "com.example.messenger53_1_mordvinov"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDObwUjXKkbKraGpl5wpLAxL2Az8N-o1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712389042274:android:94f238f83b2e666244b13b",
+        "android_client_info": {
+          "package_name": "com.example.messenger53_1_supess"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDObwUjXKkbKraGpl5wpLAxL2Az8N-o1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712389042274:android:9782ceecfd2384a044b13b",
+        "android_client_info": {
+          "package_name": "com.example.messengerMIN_supess"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDObwUjXKkbKraGpl5wpLAxL2Az8N-o1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712389042274:android:55ed085bdb62c55444b13b",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDObwUjXKkbKraGpl5wpLAxL2Az8N-o1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712389042274:android:781e177385049ab144b13b",
+        "android_client_info": {
+          "package_name": "com.example.tiliga"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDObwUjXKkbKraGpl5wpLAxL2Az8N-o1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
